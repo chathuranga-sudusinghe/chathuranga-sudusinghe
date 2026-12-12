@@ -1,41 +1,32 @@
 # Hi, I’m Chathuranga Sudusinghe
 
-**AI/ML Engineer | Applied AI Researcher | Advanced RITTech MBCS | Trustworthy AI | Human-in-the-Loop & Agentic AI | Generative AI & RAG | MLOps | AWS & Azure | Cheminformatics**
+**AI/ML Engineer | Applied AI Researcher**  
+Generative AI · Agentic AI · Trustworthy AI · Production ML & MLOps
 
-Advanced RITTech registered professional and Professional Member of **BCS, The Chartered Institute for IT (MBCS)**, and Professional Member of **IEEE and the IEEE Computer Society**.
+I design and build end-to-end, production-oriented AI systems, specializing in reliable LLM applications, governed agentic workflows, machine learning and cloud-native AI solutions.
 
-I design and build end-to-end, production-oriented AI systems across Machine Learning, Deep Learning, Generative AI, Retrieval-Augmented Generation (RAG), Agentic AI, Human-in-the-Loop AI, multimodal AI, LLM fine-tuning, MLOps, cloud engineering, and trustworthy AI.
+### Core Expertise
 
-My current applied research focuses on reliable AI for high-stakes and decision-intensive systems, including fraud detection under constrained human-review capacity, retail demand forecasting and inventory-risk decision support, molecular property prediction using Graph Neural Networks, governed agentic AI workflows, and selected scientific-AI applications.
+| | |
+| --- | --- |
+| **AI/ML Engineering**<br>Machine Learning, Deep Learning, Model Evaluation, Feature Engineering, Recommendation Systems | **Generative & Agentic AI**<br>LLMs, RAG, LangChain, LangGraph, MCP, HITL, Multimodal AI, Fine-tuning |
+| **Trustworthy AI**<br>Governance, Explainability, Grounding, Reliability, Human Oversight, Auditability | **Backend & Full-Stack AI**<br>Python, FastAPI, PostgreSQL, pgvector, React, TypeScript, Next.js |
+| **MLOps & Cloud**<br>AWS, Azure, Docker, Kubernetes, Terraform, GitHub Actions, CI/CD, Monitoring | **Data Engineering & Scientific AI**<br>SQL, pandas, Kafka, Airflow, ETL, Graph Neural Networks, Cheminformatics |
 
-## Core Skills
+**Professional Credentials**  
+BCS Advanced RITTech · MBCS · IEEE Professional Member · IEEE Computer Society Member
 
-- **AI/ML Engineering:** Machine Learning, Deep Learning, model evaluation, feature engineering, recommendation systems
-- **Generative AI & RAG:** LLM applications, embeddings, vector retrieval, pgvector, grounded generation, citation validation
-- **Agentic AI & HITL:** LangChain, LangGraph, stateful workflows, tool calling, approval workflows, Human-in-the-Loop AI
-- **Trustworthy AI & Governance:** LLM reliability, evidence sufficiency, selective abstention, explainability, deterministic controls, human oversight, AI governance, auditability
-- **MCP & Governed Automation:** governed tool integration, controlled execution, safety gates, access controls, auditable workflows
-- **Backend & Full-Stack AI:** Python, FastAPI, PostgreSQL, React, TypeScript, Next.js
-- **MLOps & Cloud:** Docker, Kubernetes, Terraform, GitHub Actions, CI/CD, monitoring, AWS, Azure
-- **Data & Workflow Engineering:** SQL, pandas, Kafka, Airflow, data validation, ETL, observability
-- **Scientific AI:** Graph Neural Networks, molecular machine learning, cheminformatics, biomedical AI, AI-assisted drug discovery
+**Research Interests**  
+Trustworthy Human-in-the-Loop and Agentic AI, high-stakes decision support, scientific machine learning, molecular ML and AI-assisted drug discovery.
 
-## Professional Registrations & Memberships
+<details>
+<summary>Additional technical and research details</summary>
 
-- **BCS Advanced RITTech — Professional Registration**
-- **BCS, The Chartered Institute for IT — Professional Member (MBCS)**
-- **IEEE — Professional Member**
-- **IEEE Computer Society — Professional Member**
+- **Reliable AI:** Embeddings, vector retrieval, citation validation, evidence sufficiency, selective abstention, deterministic controls, access controls and safety gates.
+- **Agentic workflows:** Stateful orchestration, tool calling, approval workflows, controlled execution and multi-agent coordination.
+- **Data engineering:** Data validation and observability.
+- **Applied research:** Fraud detection under constrained human-review capacity, retail demand forecasting, inventory-risk decision support, molecular property prediction and biomedical AI.
 
-## Research Interests
+</details>
 
-My primary research interest is **Trustworthy Human-in-the-Loop and Agentic AI for high-stakes decision-support systems**, with emphasis on LLM reliability, explainability, selective abstention, evidence sufficiency, human oversight, multi-agent coordination, and auditable AI workflows.
-
-Secondary interests include **scientific machine learning, Graph Neural Networks, cheminformatics, molecular machine learning, biomedical AI, and AI-assisted drug discovery**.
-
-## Connect
-
-[LinkedIn](https://linkedin.com/in/chathuranga-sudusinghe) |
-[ORCID](https://orcid.org/0009-0002-5255-0023) |
-[Kaggle](https://kaggle.com/indrajithsudusinghe) |
-[Email](mailto:chathuranga.cont@gmail.com)
+[LinkedIn](https://linkedin.com/in/chathuranga-sudusinghe) · [ORCID](https://orcid.org/0009-0002-5255-0023) · [Kaggle](https://kaggle.com/indrajithsudusinghe) · [Email](mailto:chathuranga.cont@gmail.com)
